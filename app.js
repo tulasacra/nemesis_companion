@@ -38,7 +38,7 @@
     ];
 
     var WEAKNESSES = [
-        { name: 'Reaction to Danger', effect: 'During an Encounter, when comparing the Intruder token number to the number of cards in your hand, treat the number on the token as 1 lower (minimum 1).' },
+        { name: 'Reaction to Danger', effect: 'During an Encounter, when comparing the Intruder token number to the number of cards in your hand, treat the number on the token as 1 lower.' },
         { name: 'Species on the Brink of Extinction', effect: 'Treat each Intruder as needing 1 fewer Injury than usual to be killed (when comparing Injuries to the blood icon total on Intruder Attack card(s)).' },
         { name: 'Susceptibility to Phosphates', effect: 'Any Intruder affected by a Fire Extinguisher Item or the Fire Control System Room Action immediately Retreats from the Room. Larvae are killed outright instead of just retreating.' },
         { name: 'The Way of Fighting', effect: 'Characters gain a combat advantage against Intruders (Intruder Attack cards are resolved less effectively / crew side gets better results in melee).' },
