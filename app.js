@@ -44,8 +44,8 @@
         { name: 'The Way of Fighting', effect: 'Characters gain a combat advantage against Intruders (Intruder Attack cards are resolved less effectively / crew side gets better results in melee).' },
         { name: 'The Way of Moving', effect: 'Intruders that are not Breeders or the Queen cannot destroy closed doors. When they try to move through a corridor with a closed door, nothing happens (door stays, Intruder stays in place).' },
         { name: 'Vital Places', effect: 'Intruders are more vulnerable to critical hits \u2014 crosshair/target symbols on Attack or Combat cards deal an extra Injury or enhanced effect.' },
-        { name: 'Vulnerability to Energy', effect: 'Energy-based weapons and effects (e.g. certain crafted items, specific attacks) deal 1 additional Injury to all Intruders.' },
-        { name: 'Vulnerability to Fire', effect: 'Intruders suffer 1 additional Injury for each damage instance from any fire source (Flamethrower, Molotov, fire markers, etc.). Additionally, if fire is present in a room with eggs, 2 eggs are destroyed per turn instead of 1.' }
+        { name: 'Vulnerability to Energy', effect: 'Intruders suffer 1 additional Injury for each damage instance from Energy Weapons.' },
+        { name: 'Vulnerability to Fire', effect: 'Intruders suffer 1 additional Injury for each damage instance from Fire. If there is a Fire marker in the Nest, destroy 2 Eggs from the Intruder board during each Fire Damage step (instead of 1).' }
     ];
 
     var RESEARCH_OBJECTS = [
