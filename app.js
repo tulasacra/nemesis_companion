@@ -42,10 +42,10 @@
         { name: 'Species on the Brink of Extinction', effect: 'All Intruders are killed when they suffer 1 fewer Injury than normal (Adults after 2 instead of 3, Queen after 4 instead of 5, etc.).' },
         { name: 'Susceptibility to Phosphates', effect: 'Any Intruder affected by a Fire Extinguisher item or the Security Room\'s Fire Control System immediately Retreats from the room. Larvae are killed outright instead of just retreating.' },
         { name: 'The Way of Fighting', effect: 'Characters gain a combat advantage against Intruders (Intruder Attack cards are resolved less effectively / crew side gets better results in melee).' },
-        { name: 'The Way of Moving', effect: 'Intruders that are not Breeders or the Queen cannot destroy closed doors. When they try to move through a corridor with a closed door, nothing happens (door stays, Intruder stays in place).' },
+        { name: 'The Way of Moving', effect: 'Intruders that are not Breeders or the Queen cannot destroy Closed Doors. When they try to move through a Corridor with a Closed Door token, nothing happens (Door stays Closed, Intruder stays in place).' },
         { name: 'Vital Places', effect: 'Intruders are more vulnerable to critical hits \u2014 crosshair/target symbols on Attack or Combat cards deal an extra Injury or enhanced effect.' },
-        { name: 'Vulnerability to Energy', effect: 'Energy-based weapons and effects (e.g. certain crafted items, specific attacks) deal 1 additional Injury to all Intruders.' },
-        { name: 'Vulnerability to Fire', effect: 'Intruders suffer 1 additional Injury for each damage instance from any fire source (Flamethrower, Molotov, fire markers, etc.). Additionally, if fire is present in a room with eggs, 2 eggs are destroyed per turn instead of 1.' }
+        { name: 'Vulnerability to Energy', effect: 'Intruders suffer 1 additional Injury for each damage instance from Energy Weapons.' },
+        { name: 'Vulnerability to Fire', effect: 'Intruders suffer 1 additional Injury for each damage instance from Fire (Flamethrower, Molotov, Fire marker). In each Room with a Fire marker 2 Eggs are destroyed per turn (instead of 1).' }
     ];
 
     var RESEARCH_OBJECTS = [
@@ -532,7 +532,7 @@
                 case 'queen':
                     // Return Queen; Nest: place Queen + Encounter / else +1 Egg
                     bag[drawn.id]++;
-                    effectText = 'Characters in the Nest Room, Encounter the Queen (4).\nOtherwise, add an additional Egg.';
+                    effectText = 'Characters in the Nest Room Encounter the Queen (4).\nOtherwise, add an additional Egg.';
                     break;
                 case 'blank':
                     // Return Blank, add 1 Adult
