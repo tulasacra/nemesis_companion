@@ -38,12 +38,12 @@
     ];
 
     var WEAKNESSES = [
-        { name: 'Reaction to Danger', effect: 'Surprise Attacks are resolved by subtracting 1 from the Intruder token value (always milder result).' },
-        { name: 'Species on the Brink of Extinction', effect: 'All Intruders are killed when they suffer 1 fewer Injury than normal (Adults after 2 instead of 3, Queen after 4 instead of 5, etc.).' },
-        { name: 'Susceptibility to Phosphates', effect: 'Any Intruder affected by a Fire Extinguisher item or the Security Room\'s Fire Control System immediately Retreats from the room. Larvae are killed outright instead of just retreating.' },
+        { name: 'Reaction to Danger', effect: 'During an Encounter, when comparing the Intruder token number to the number of cards in your hand, treat the number on the token as 1 lower (minimum 1).' },
+        { name: 'Species on the Brink of Extinction', effect: 'Treat each Intruder as needing 1 fewer Injury than usual to be killed (when comparing Injuries to the blood icon total on Intruder Attack card(s)).' },
+        { name: 'Susceptibility to Phosphates', effect: 'Any Intruder affected by a Fire Extinguisher Item or the Fire Control System Room Action immediately Retreats from the Room. Larvae are killed outright instead of just retreating.' },
         { name: 'The Way of Fighting', effect: 'Characters gain a combat advantage against Intruders (Intruder Attack cards are resolved less effectively / crew side gets better results in melee).' },
-        { name: 'The Way of Moving', effect: 'Intruders that are not Breeders or the Queen cannot destroy closed doors. When they try to move through a corridor with a closed door, nothing happens (door stays, Intruder stays in place).' },
-        { name: 'Vital Places', effect: 'Intruders are more vulnerable to critical hits \u2014 crosshair/target symbols on Attack or Combat cards deal an extra Injury or enhanced effect.' },
+        { name: 'The Way of Moving', effect: 'Intruders that are not Breeders or the Queen cannot destroy Closed Doors. When they try to move through a Corridor with a Closed Door token, nothing happens (Door stays Closed, Intruder stays in place).' },
+        { name: 'Vital Places', effect: 'When a Shoot Action or Melee Attack applies Injuries from the Combat die, each Injury from a die face that shows target symbols (not the curl-only hit faces) deals 1 additional Injury.' },
         { name: 'Vulnerability to Energy', effect: 'Intruders suffer 1 additional Injury for each damage instance from Energy Weapons.' },
         { name: 'Vulnerability to Fire', effect: 'Intruders suffer 1 additional Injury for each damage instance from Fire. If there is a Fire marker in the Nest, destroy 2 Eggs from the Intruder board during each Fire Damage step (instead of 1).' }
     ];
