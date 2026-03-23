@@ -38,14 +38,14 @@
     ];
 
     var WEAKNESSES = [
-        { name: 'Reaction to Danger', effect: 'Surprise Attacks are resolved by subtracting 1 from the Intruder token value (always milder result).' },
-        { name: 'Species on the Brink of Extinction', effect: 'All Intruders are killed when they suffer 1 fewer Injury than normal (Adults after 2 instead of 3, Queen after 4 instead of 5, etc.).' },
-        { name: 'Susceptibility to Phosphates', effect: 'Any Intruder affected by a Fire Extinguisher item or the Security Room\'s Fire Control System immediately Retreats from the room. Larvae are killed outright instead of just retreating.' },
-        { name: 'The Way of Fighting', effect: 'Characters gain a combat advantage against Intruders (Intruder Attack cards are resolved less effectively / crew side gets better results in melee).' },
-        { name: 'The Way of Moving', effect: 'Intruders that are not Breeders or the Queen cannot destroy Closed Doors. When they try to move through a Corridor with a Closed Door token, nothing happens (Door stays Closed, Intruder stays in place).' },
-        { name: 'Vital Places', effect: 'Intruders are more vulnerable to critical hits \u2014 crosshair/target symbols on Attack or Combat cards deal an extra Injury or enhanced effect.' },
-        { name: 'Vulnerability to Energy', effect: 'Intruders suffer 1 additional Injury for each damage instance from Energy Weapons.' },
-        { name: 'Vulnerability to Fire', effect: 'Intruders suffer 1 additional Injury for each damage instance from Fire (Flamethrower, Molotov, Fire marker). In each Room with a Fire marker 2 Eggs are destroyed per turn (instead of 1).' }
+        { name: 'Reaction to Danger', effect: 'The value of tokens when checking Surprise Attack is reduced by 1 (to a minimum of 1).' },
+        { name: 'Species on the Brink of Extinction', effect: 'The amount of Injuries needed to kill any Intruder is decreased by 1.' },
+        { name: 'Susceptibility to Phosphates', effect: 'Each Intruder affected by the Fire Extinguisher or Fire Control System retreats and suffers 1 Injury.' },
+        { name: 'The Way of Fighting', effect: 'If an Adult Intruder attacks you with a "Bite", it deals a Light Wound instead of a Serious Wound.' },
+        { name: 'The Way of Moving', effect: 'Intruders other than the Queen and Breeders cannot destroy Closed Doors.' },
+        { name: 'Vital Places', effect: 'Combat die results against Adult Intruders that would be a Hit are treated as a Double Hit instead.' },
+        { name: 'Vulnerability to Energy', effect: 'Any Energy Weapon Attack that deals at least 1 Injury deals 1 additional Injury.' },
+        { name: 'Vulnerability to Fire', effect: 'When an Intruder suffers an Injury from Fire, Molotov Coctail, or Flamethrower, it suffers 1 additional Injury.' }
     ];
 
     var RESEARCH_OBJECTS = [
